@@ -36,28 +36,19 @@ nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}.name
 </style>
 <nav class="wrap" aria-label="Main"><a class="name" href="#top">Oren Bareket</a><a href="#mind">On my mind</a><a href="#writing">Writing</a><a href="#projects">Side projects</a><a href="#background">Background</a></nav>
 <main id="top">
-<section class="hi wrap">
-<h1>I’m Oren, an attorney and compliance officer.</h1>
-<p class="lead">I work at Bright Data, with legal, product and customers.</p>
-</section>
-
 <style>
-.scene{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,.95fr) minmax(0,1fr);column-gap:clamp(16px,2.5vw,44px);align-items:end;position:relative;border-bottom:3px solid var(--ink)}
-.qs{list-style:none;margin:0;padding:0 0 clamp(30px,5vw,72px);display:grid;gap:clamp(24px,3vw,42px)}
-.qs li{font:400 clamp(20px,2.3vw,32px)/1.16 "Hedvig Letters Serif",Georgia,serif;letter-spacing:-.02em;color:var(--soft);text-wrap:balance}
-.qs:first-child{text-align:right}
-.fig{display:flex;justify-content:center}.fig img{width:min(100%,330px);display:block;height:auto}
-@media(max-width:700px){.scene{grid-template-columns:minmax(0,1fr);border:0}.fig{order:-1;border-bottom:3px solid var(--ink)}.fig img{width:min(66%,260px)}.qs,.qs:first-child{text-align:left;gap:18px;padding:22px 0 0}.qs li{font-size:24px}.qs+.fig+.qs{padding-top:18px}}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,330px);gap:24px clamp(24px,5vw,80px);align-items:center;border-bottom:3px solid var(--ink)}
+.hero img{width:100%;display:block;height:auto;align-self:end}
+@media(max-width:700px){.hero{grid-template-columns:minmax(0,1fr)}.hero img{width:min(66%,260px);margin:auto}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
-<section class="wrap" aria-label="Questions on my mind">
-<!-- QUESTIONS: add or change a line on either side -->
-<div class="scene" id="scene">
-<ul class="qs"><li>What counts as public data?</li><li>What will the legal profession look like?</li></ul>
-<div class="fig"><img src="portrait.webp" width="730" height="854" alt="Portrait of Oren, smiling, in an open shirt"></div>
-<ul class="qs"><li>How do we know a request comes from a verified person, when AI agents and others can act in their name?</li></ul>
+<section class="wrap"><div class="hero">
+<div class="hi">
+<h1>Hi, I’m Oren.</h1>
+<p class="lead">I’m an attorney and I do compliance work, but I enjoy sitting at the intersection of legal, customers and sometimes product.</p>
 </div>
-</section>
+<img src="portrait.webp" width="730" height="854" alt="Portrait of Oren, smiling, in an open shirt">
+</div></section>
 
 <style>
 .sec{padding-block:clamp(40px,4.6vw,66px)}.sec~.sec{border-top:1px solid var(--line)}
@@ -67,12 +58,13 @@ nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}.name
 <div class="wrap">
 <style>
 .mind{display:grid;gap:clamp(44px,4.4vw,60px)}.mind h3{font-size:clamp(30px,3.6vw,48px);line-height:1.08;color:var(--blue)}
-.mind b{display:block;font-weight:500;margin-bottom:4px}
+.own{font-size:20px;font-weight:500}.mind b{display:block;font-weight:500;margin-bottom:4px}
 .ask .now{font:400 18px/1.55 "Instrument Sans",system-ui,sans-serif;letter-spacing:0;color:var(--soft);margin-top:12px;max-width:42em}.case+.case{margin-top:16px}.case{margin-top:20px;font-size:18px;max-width:42em}.more{margin-top:30px;font-weight:500;font-size:18px}.ask{list-style:none;margin:10px 0 0;padding:0}.ask li{color:var(--blue);font:400 clamp(20px,1.8vw,24px)/1.3 "Hedvig Letters Serif",Georgia,serif;letter-spacing:-.015em;padding-block:14px;border-top:1px solid var(--line);text-wrap:balance}
 .mind article>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px 48px;margin-top:20px;font-size:18px}
 </style>
 <!-- ON MY MIND: each <article> is a question, its two sides, a case, and what stays open -->
 <section class="sec lay" id="mind"><h2>On my mind</h2><div class="mind">
+<p class="own">My work made me reflect on these questions. The thoughts are my own, not my employer’s.</p>
 <article><h3>What counts as public data?</h3>
 <div><p><b>By form</b> Data is public if anyone can open the website. This test is easy to apply, but adding a login is enough to change the answer.</p>
 <p><b>By substance</b> Data is public because of what it is: who it is about, why it was collected and whom it serves. This test is harder to apply, but a login changes nothing.</p></div>
@@ -113,7 +105,7 @@ nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}.name
 </style>
 <section class="sec lay" id="background"><h2>Background</h2><div class="bg">
 <div><h3>Work</h3><ul>
-<li>Compliance Officer<span>Bright Data, 2026 to present</span></li>
+<li>Compliance Officer<span>2026 to present</span></li>
 <li>Blockchain Investigator and E-Discovery Specialist<span>KPMG Israel, 2024 to 2026</span></li>
 <li>Junior Commercial Lawyer<span>Y. Ben-Dror Law Firm, 2024</span></li>
 <li>Legal Intern<span>Naschitz, Brandes, Amir &amp; Co., 2021 to 2023</span></li></ul></div>
