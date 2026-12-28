@@ -34,7 +34,7 @@ nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}.name
 
 @media(max-width:520px){.name{width:100%}nav{gap:0 24px}}
 </style>
-<nav class="wrap" aria-label="Main"><a class="name" href="#top">Oren Bareket</a><a href="#mind">On my mind</a><a href="#writing">Writing</a><a href="#projects">Side projects</a><a href="#background">Background</a></nav>
+<nav class="wrap" aria-label="Main"><a class="name" href="#top">Oren Bareket</a><a href="#work">Work</a><a href="#mind">On my mind</a><a href="#writing">Writing</a><a href="#projects">Side projects</a><a href="#education">Education</a></nav>
 <main id="top">
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,330px);gap:24px clamp(24px,5vw,80px);align-items:center;border-bottom:3px solid var(--ink)}
@@ -57,27 +57,40 @@ nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}.name
 </style>
 <div class="wrap">
 <style>
-.mind{display:grid;gap:clamp(44px,4.4vw,60px)}.mind h3{font-size:clamp(30px,3.6vw,48px);line-height:1.08;color:var(--blue)}
+.jobs{list-style:none;margin:0;padding:0}.jobs li{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 32px;padding-block:26px;border-bottom:1px solid var(--line)}.jobs li:first-child{padding-top:0}.jobs li:last-child{border:0;padding-bottom:0}
+.yr{font:400 24px/1.2 "Hedvig Letters Serif",Georgia,serif;color:var(--blue);padding-top:5px}.jobs h3{font-size:clamp(26px,2.7vw,36px);line-height:1.12}.jobs p{font-size:18px;margin-top:10px}.jobs .org{color:var(--soft);margin-top:4px}
+@media(max-width:600px){.jobs li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<!-- WORK: newest first -->
+<section class="sec lay" id="work"><h2>Work</h2><ul class="jobs">
+<li><span class="yr">2026 to now</span><div><h3>Compliance Officer</h3><p>I check who customers are and what they really plan to do, sometimes on a live call with them. I also handle privacy requests, and work with legal and product on how all of this gets done.</p></div></li>
+<li><span class="yr">2024 to 2026</span><div><h3>Blockchain Investigator and E-Discovery Specialist</h3><p class="org">KPMG Israel</p><p>I traced blockchain transactions to look for fraud, and wrote reports on what I found. I also ran an e-discovery project.</p></div></li>
+<li><span class="yr">2024</span><div><h3>Junior Commercial Lawyer</h3><p class="org">Y. Ben-Dror Law Firm</p><p>I drafted and reviewed commercial contracts.</p></div></li>
+<li><span class="yr">2021 to 2023</span><div><h3>Legal Intern</h3><p class="org">Naschitz, Brandes, Amir &amp; Co.</p><p>I worked on due diligence for investors and revised commercial agreements.</p></div></li>
+</ul></section>
+
+<style>
+.mind{display:grid;gap:0}.mind details{border-top:1px solid var(--line);padding-block:22px}.mind details:last-child{padding-bottom:0}.mind .own{margin-bottom:26px}.mind summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:24px;align-items:baseline}.mind summary::-webkit-details-marker{display:none}.mind summary::after{content:"+";font-size:32px;line-height:1;color:var(--blue)}.mind details[open] summary::after{content:"−"}.mind h3{font-size:clamp(30px,3.6vw,48px);line-height:1.08;color:var(--blue)}
 .own{font-size:20px;font-weight:500}.mind b{display:block;font-weight:500;margin-bottom:4px}
 .ask .now{font:400 18px/1.55 "Instrument Sans",system-ui,sans-serif;letter-spacing:0;color:var(--soft);margin-top:12px;max-width:42em}.case+.case{margin-top:16px}.case{margin-top:20px;font-size:18px;max-width:42em}.more{margin-top:30px;font-weight:500;font-size:18px}.ask{list-style:none;margin:10px 0 0;padding:0}.ask li{color:var(--blue);font:400 clamp(20px,1.8vw,24px)/1.3 "Hedvig Letters Serif",Georgia,serif;letter-spacing:-.015em;padding-block:14px;border-top:1px solid var(--line);text-wrap:balance}
-.mind article>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px 48px;margin-top:20px;font-size:18px}
+.mind details>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px 48px;margin-top:20px;font-size:18px}
 </style>
-<!-- ON MY MIND: each <article> is a question, its two sides, a case, and what stays open -->
+<!-- ON MY MIND: each <details> is a question, its two sides, a case, and what stays open -->
 <section class="sec lay" id="mind"><h2>On my mind</h2><div class="mind">
 <p class="own">My work made me reflect on these questions. The thoughts are my own, not my employer’s.</p>
-<article><h3>What counts as public data?</h3>
+<details><summary><h3>What counts as public data?</h3></summary>
 <div><p><b>By form</b> Data is public if anyone can open the website. This test is easy to apply, but adding a login is enough to change the answer.</p>
 <p><b>By substance</b> Data is public because of what it is: who it is about, why it was collected and whom it serves. This test is harder to apply, but a login changes nothing.</p></div>
 <p class="case">A current example from Israel. Real estate transactions are reported to the Tax Authority by law, and since 2016 the government’s policy has been to open its databases to the public unless there is a good reason not to. In 2026, an independent project published a free, searchable copy of the transactions database. The authority said the data raises questions of tax secrecy and privacy, and added a login, <a href="https://www.globes.co.il/news/article.aspx?did=1001557987">which blocks software from copying it</a>. It says people can still see the data once they identify themselves. By form, the data became less public. By substance, it is the same data.</p>
 <p class="more">Open questions</p>
-<ul class="ask"><li>Does it matter why the data is collected: to make money, or to make it accessible to everyone?</li><li>Is it public if I can see one record at a time, but not all of them?</li></ul></article>
-<article><h3>What will the legal profession look like?</h3>
+<ul class="ask"><li>Does it matter why the data is collected: to make money, or to make it accessible to everyone?</li><li>Is it public if I can see one record at a time, but not all of them?</li></ul></details>
+<details><summary><h3>What will the legal profession look like?</h3></summary>
 <div><p><b>What is</b> Explaining the law. The philosopher Jeremy Bentham called the person who does this the expositor. This work has filled most of a lawyer’s day, and AI is taking on more of it. Richard Susskind, who writes about the future of lawyers, argues that <a href="https://www.legalfutures.co.uk/latest-news/susskind-judgement-will-not-save-lawyers-from-march-of-ai">human judgment won’t protect them from AI</a>.</p>
 <p><b>What ought to be</b> Asking what the law should be. Bentham called this person the censor, in the sense of a critic. As explaining takes less time, this part matters more. Someone still has to take a position, give reasons and answer for it.</p></div>
 <p class="case">This matters most in areas that are not regulated yet. Companies working there often have no clear rule to look up. They have to decide for themselves what is right, write it into their own policies and be ready to defend it.</p>
 <p class="case">So the work becomes more proactive: lawyers will ask less “is this allowed?” after the fact, and more “is this how it should work?” from the start. In 2022 I wrote about <a href="https://www.legaltechnologist.co.uk/article/the-legal-knowledge-engineer-the-answer-to-lawyers-who-want-to-lead-technology-innovation/">the legal knowledge engineer</a>, a role from Susskind’s <cite>Tomorrow’s Lawyers</cite>: a lawyer who helps design the system, and so can ask that second question in time.</p>
 <p class="more">Open question</p>
-<ul class="ask"><li>Will traditional legal jobs give way to roles like the legal engineer?<p class="now">Legal engineers combine law and technology to change how legal work gets done. In the United States, 46 lawyers left the 200 largest law firms for AI companies in the first half of 2026, and <a href="https://www.abajournal.com/web/article/the-rise-of-the-legal-engineer">15 of them became legal engineers</a>.</p></li></ul></article>
+<ul class="ask"><li>Will traditional legal jobs give way to roles like the legal engineer?<p class="now">Legal engineers combine law and technology to change how legal work gets done. In the United States, 46 lawyers left the 200 largest law firms for AI companies in the first half of 2026, and <a href="https://www.abajournal.com/web/article/the-rise-of-the-legal-engineer">15 of them became legal engineers</a>.</p></li></ul></details>
 </div></section>
 
 
@@ -103,12 +116,7 @@ nav a{min-height:44px;display:flex;align-items:center;text-decoration:none}.name
 .bg{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:28px 40px}
 .bg ul{list-style:none;margin:14px 0 0;padding:0}.bg li{padding-block:7px;line-height:1.4;font-weight:500}.bg li span{display:block;font-weight:400;color:var(--soft)}
 </style>
-<section class="sec lay" id="background"><h2>Background</h2><div class="bg">
-<div><h3>Work</h3><ul>
-<li>Compliance Officer<span>2026 to present</span></li>
-<li>Blockchain Investigator and E-Discovery Specialist<span>KPMG Israel, 2024 to 2026</span></li>
-<li>Junior Commercial Lawyer<span>Y. Ben-Dror Law Firm, 2024</span></li>
-<li>Legal Intern<span>Naschitz, Brandes, Amir &amp; Co., 2021 to 2023</span></li></ul></div>
+<section class="sec lay" id="education"><h2>Education</h2><div class="bg">
 <div><h3>Law</h3><ul>
 <li>Israel Bar Association<span>Admitted 2023</span></li>
 <li>LL.B. in Law and B.A. in Government<span>Reichman University, 2017 to 2021</span></li></ul></div>
